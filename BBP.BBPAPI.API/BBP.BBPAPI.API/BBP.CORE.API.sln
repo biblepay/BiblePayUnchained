@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.9.12120.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BBP.CORE.API", "BBP.CORE.API.csproj", "{10729B5A-7633-49A9-B94D-36B318B1B064}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NBitcoin", "..\..\Dependencies\Dependencies\NBitcoin-master\NBitcoin\NBitcoin.csproj", "{9A5D7750-C88F-44B3-93EA-E922AA0F009F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BMSCommon", "..\..\Dependencies\Dependencies\BMSCommon\BMSCommon\BMSCommon.csproj", "{49EE00F9-D2B7-419F-A86F-CB260222FF6A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BBP.ModelNew.Shared", "..\..\Dependencies\Dependencies\BBP.ModelNew.Shared\BBP.ModelNew.Shared.csproj", "{CA994618-5115-52B3-92CA-82864AC0721D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BBPModelShared", "..\..\Dependencies\Dependencies\BBP.Model.Shared\BBPModelShared.csproj", "{7A5BD105-F45E-AFB0-59DE-D890FDCD12DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10729B5A-7633-49A9-B94D-36B318B1B064}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10729B5A-7633-49A9-B94D-36B318B1B064}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10729B5A-7633-49A9-B94D-36B318B1B064}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10729B5A-7633-49A9-B94D-36B318B1B064}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A5D7750-C88F-44B3-93EA-E922AA0F009F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A5D7750-C88F-44B3-93EA-E922AA0F009F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A5D7750-C88F-44B3-93EA-E922AA0F009F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A5D7750-C88F-44B3-93EA-E922AA0F009F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49EE00F9-D2B7-419F-A86F-CB260222FF6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49EE00F9-D2B7-419F-A86F-CB260222FF6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49EE00F9-D2B7-419F-A86F-CB260222FF6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49EE00F9-D2B7-419F-A86F-CB260222FF6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA994618-5115-52B3-92CA-82864AC0721D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA994618-5115-52B3-92CA-82864AC0721D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA994618-5115-52B3-92CA-82864AC0721D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA994618-5115-52B3-92CA-82864AC0721D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A5BD105-F45E-AFB0-59DE-D890FDCD12DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A5BD105-F45E-AFB0-59DE-D890FDCD12DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A5BD105-F45E-AFB0-59DE-D890FDCD12DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A5BD105-F45E-AFB0-59DE-D890FDCD12DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C4537C2-17FA-4E56-BE78-3DEEB9CDEF78}
+	EndGlobalSection
+EndGlobal

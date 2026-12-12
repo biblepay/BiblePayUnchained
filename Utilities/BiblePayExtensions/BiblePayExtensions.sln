@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12328.437 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BiblePayExtensions", "BiblePayExtensions\BiblePayExtensions.csproj", "{AFE0D358-D3BA-46B4-A1A4-217578B321BC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BMSCommon", "..\..\Dependencies\Dependencies\BMSCommon\BMSCommon\BMSCommon.csproj", "{90AF8164-2492-449D-A538-28469ABF38F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BBPClientApi", "..\..\BBP.BBPCLIENTAPI.API\BBPClientApi\BBPClientApi.csproj", "{2CD5486A-2D57-30A8-119E-26375A0D215B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AFE0D358-D3BA-46B4-A1A4-217578B321BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFE0D358-D3BA-46B4-A1A4-217578B321BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFE0D358-D3BA-46B4-A1A4-217578B321BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFE0D358-D3BA-46B4-A1A4-217578B321BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90AF8164-2492-449D-A538-28469ABF38F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90AF8164-2492-449D-A538-28469ABF38F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90AF8164-2492-449D-A538-28469ABF38F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90AF8164-2492-449D-A538-28469ABF38F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CD5486A-2D57-30A8-119E-26375A0D215B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CD5486A-2D57-30A8-119E-26375A0D215B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CD5486A-2D57-30A8-119E-26375A0D215B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CD5486A-2D57-30A8-119E-26375A0D215B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DE760B1B-5A9C-46A8-9C0F-118213C07A37}
+	EndGlobalSection
+EndGlobal

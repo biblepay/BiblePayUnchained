@@ -1,0 +1,49 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>BBPAPI</AssemblyName>
+    <RootNamespace>BBPAPI</RootNamespace>
+	  <TargetFrameworks>net48;net8.0</TargetFrameworks>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <WarningsAsErrors>NU1605</WarningsAsErrors>
+    <NoWarn>1701;1702;NU1701;</NoWarn>
+    <OutputPath></OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Retired\BitcoinSync.cs" />
+    <Compile Remove="Retired\BlockChairTestHarness.cs" />
+    <Compile Remove="Retired\POSE.cs" />
+    <Compile Remove="Retired\ProcessThreading.cs" />
+    <Compile Remove="Retired\Raid.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="GoogleAuthenticator" Version="3.1.1" />
+    <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="5.7.0" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="9.0.7" />
+    <PackageReference Include="Npgsql" Version="8.0.3" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="5.7.0" />
+
+	  <PackageReference Include="System.Net.Http" Version="4.3.4" />
+    <PackageReference Include="System.Text.Json" Version="9.0.7" />
+	  <PackageReference Include="uplink.NET" Version="2.12.3392">
+	  </PackageReference>
+	  <PackageReference Include="uplink.NET.Linux" Version="2.14.3772">
+	  </PackageReference>
+	  <PackageReference Include="uplink.NET.Win" Version="2.14.3772">
+	  </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Dependencies\Dependencies\BBP.Model.Shared\BBPModelShared.csproj" />
+    <ProjectReference Include="..\..\Dependencies\Dependencies\BBP.ModelNew.Shared\BBP.ModelNew.Shared.csproj" />
+    <ProjectReference Include="..\..\Dependencies\Dependencies\BMSCommon\BMSCommon\BMSCommon.csproj" />
+    <ProjectReference Include="..\..\Dependencies\Dependencies\NBitcoin-master\NBitcoin\NBitcoin.csproj" />
+    <!-- Local BBP key handling (sign requests, derive public keys) so private keys don't have to be sent to the API. -->
+  </ItemGroup>
+
+</Project>

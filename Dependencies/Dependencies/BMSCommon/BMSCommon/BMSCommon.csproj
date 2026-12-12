@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	  <TargetFrameworks>net48;net8.0</TargetFrameworks>
+	  <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Retired\**" />
+    <EmbeddedResource Remove="Retired\**" />
+    <None Remove="Retired\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Database.cs" />
+    <Compile Remove="DNSResolver.cs" />
+    <Compile Remove="DNSServer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FFMpegCore" Version="4.8.0" />
+	  <!--    <PackageReference Include="ICSharpCode.SharpZipLib.dll" Version="0.85.4.369" />-->
+	  
+	  
+	  
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="1.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="5.7.0" />
+    <PackageReference Include="System.Text.Json" Version="9.0.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Scholes\" />
+  </ItemGroup>
+
+</Project>

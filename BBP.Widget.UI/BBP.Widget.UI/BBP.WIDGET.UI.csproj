@@ -1,0 +1,269 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+	<PlatformTarget>AnyCPU</PlatformTarget>
+	<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+	<EmbeddedResourceUseDependentUponConvention>true</EmbeddedResourceUseDependentUponConvention>
+	<RootNamespace>$(MSBuildProjectName.Replace(" ", "_").Replace("-", "_"))</RootNamespace>
+	<NoWarn>CA1416</NoWarn>
+	<TargetFrameworks>net48;net8.0</TargetFrameworks>
+
+	  <ForceDesignerDPIUnaware>true</ForceDesignerDPIUnaware>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))'=='net'">
+	<OutputPath>bin\</OutputPath>
+	<OutputType>Library</OutputType>
+	<RunCommand>$(ProgramFiles)\IIS Express\iisexpress.exe</RunCommand>
+	<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+	<RunArguments>/config:".\Properties\applicationhost.config"</RunArguments>
+	<AspNetCoreModuleName>AspNetCoreModuleV2</AspNetCoreModuleName>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))'!='net'">
+	<StartupObject>$(RootNamespace).Startup</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))'=='net'">
+	<Reference Include="Microsoft.CSharp" />
+	<Reference Include="System.Windows.Forms">
+	  <Aliases>swf</Aliases>
+	</Reference>
+	<Reference Include="System.Data.DataSetExtensions" />
+	<Compile Remove="Startup.cs" />
+	<Content Include="Startup.cs" />
+  </ItemGroup>
+
+  <!-- Retired code kept for reference, not built (e.g. the old Options Analyzer, replaced by the Quant tab). -->
+  <ItemGroup>
+    <Compile Remove="DeadCode\**" />
+    <EmbeddedResource Remove="DeadCode\**" />
+    <None Include="DeadCode\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<Folder Include="Themes\" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<Content Update="Default.json">
+	  <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	</Content>
+	<Content Update="Web.config">
+	  <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+	</Content>
+  </ItemGroup>
+
+  <ItemGroup>
+	<None Remove="Default.html" />
+	<None Remove="xfavicon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<Content Include="Default.html">
+	  <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+	</Content>
+
+	<Content Include="favicon.ico">
+	  <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+	  <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	</Content>
+
+	<Content Include="Test\AspxDemo.aspx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HtmlSanitizer" Version="10.0.1120" />
+    <PackageReference Include="System.Numerics.Vectors" Version="4.6.1" />
+    <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.1.2" />
+    <PackageReference Include="Wisej-4" Version="4.0.9" />
+    <PackageReference Include="Wisej-4-BingWallpaper" Version="4.0.9" />
+    <PackageReference Include="Wisej-4-ChartJS" Version="4.0.9" />
+    <PackageReference Include="Wisej-4-CKEditor" Version="4.0.9" />
+    <PackageReference Include="Wisej-4-ClientClipboard" Version="4.0.8" />
+    <PackageReference Include="Wisej-4-FontAwesome" Version="4.0.9" />
+    <PackageReference Include="Wisej-4-NavigationBar" Version="4.0.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\BBP.BBPCLIENTAPI.API\BBPClientApi\BBPClientApi.csproj" />
+    <ProjectReference Include="..\..\Dependencies\Dependencies\BBP.Model.Shared\BBPModelShared.csproj" />
+    <ProjectReference Include="..\..\Dependencies\Dependencies\BBP.ModelNew.Shared\BBP.ModelNew.Shared.csproj" />
+    </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Accountability\AccountabilityMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BBPUniv\UnivFinalExam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BBPUniv\BBPUniversity.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\AdminAddExpenseAndRevenue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\Chat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\ChatWith.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\CommentAdd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Gospel\WikiTheology.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\ProfileEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Proposal\GObjectList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Proposal\ProposalList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Proposal\ProposalAdd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Prayer\PrayerAdd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Prayer\PrayerList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserControls\UserControlNotifications.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Video\VideoView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Video\ProphecyRoom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ticket\TicketView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ticket\TicketDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ticket\TicketAdd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\PDFViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Finance\QuantTradeIdeas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Gospel\TheologicalStudiesMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\HTMLRawViewPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Gospel\CoreBeliefsMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Gospel\IllustrationsMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\IFrameViewPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\ExternalMainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Test\AspxHost.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserControls\UserControlThreadedReply.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Core\UserLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NFT\NFTMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Finance\FinanceMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\MessagePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NFT\NFTEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NFT\WellView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NFT\WellsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NFT\NFTView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NFT\NFTList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Options\Analyzer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CryptoBEP20\BBPBridge.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NFT\NFTAdd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="Finance\ERCUserWallet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CryptoBEP20\MintWallet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserControls\UserControlImageGallery.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UserControls\UserControlConnectToMetaMask.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Video\VideoView.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Update="NFT\WellView.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Images\bbp0.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Images\showroom1.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Resources\Shiba-Inu-Logo.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+
+</Project>

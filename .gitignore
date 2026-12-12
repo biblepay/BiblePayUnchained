@@ -399,3 +399,21 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# Machine-local files (added 2026-12-12)
+# IIS Express site config: generated per machine, holds local paths and ports
+applicationhost.config
+# Windows Explorer thumbnail and folder caches
+[Tt]humbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# Widget uploads (added 2026-12-12): profile pictures and NFT images users upload while the app runs land here.
+# Ignore them all, except the six images the repo ships with.
+BBP.Widget.UI/BBP.Widget.UI/UploadedFiles/*
+!BBP.Widget.UI/BBP.Widget.UI/UploadedFiles/avatarrob.png
+!BBP.Widget.UI/BBP.Widget.UI/UploadedFiles/BBP CHIPMUNK.png
+!BBP.Widget.UI/BBP.Widget.UI/UploadedFiles/bbpairplane.png
+!BBP.Widget.UI/BBP.Widget.UI/UploadedFiles/BBPChipmunk2.png
+!BBP.Widget.UI/BBP.Widget.UI/UploadedFiles/bbp_Bear.png
+!BBP.Widget.UI/BBP.Widget.UI/UploadedFiles/greenchipmunk.png
